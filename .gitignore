@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+server/rooms-db.json
+
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+*.iml
+*.tsbuildinfo
+.DS_Store

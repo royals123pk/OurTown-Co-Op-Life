@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">OurTown Metro Life</string>
+    <string name="title_activity_main">OurTown Metro Life</string>
+    <string name="package_name">com.ourtown.metrolife</string>
+    <string name="custom_url_scheme">com.ourtown.metrolife</string>
+</resources>
